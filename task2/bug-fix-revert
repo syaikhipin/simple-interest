@@ -1,0 +1,29 @@
+curl -k https://api.github.com/repos/syaikhipin/mcino-Introduction-to-Git-and-GitHub/pulls
+[
+  {
+    "id": 123456789,
+    "number": 1,
+    "state": "open",
+    "title": "Fix typo in README",
+    "body": "This PR fixes a typo in the README file",
+    "user": {
+      "login": "syaikhipin",
+      "id": 1263409
+    },
+    "head": {
+      "label": "syaikhipin:bug-fix-typo",
+      "ref": "bug-fix-typo",
+      "sha": "7c8d9e0",
+      "repo": {
+        "id": 1118026665,
+        "name": "mcino-Introduction-to-Git-and-GitHub",
+        "full_name": "syaikhipin/mcino-Introduction-to-Git-and-GitHub"
+      }
+    },
+    "base": {
+      "label": "syaikhipin:main",
+      "ref": "main",
+      "sha": "3a4f5b6"
+    }
+  }
+]
